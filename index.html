@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dr. Saurabh Jaiswal Skin & Hair Clinic - Advanced dermatology treatments for healthy and beautiful skin in Nagpur.">
+    <title>Dr. Saurabh Jaiswal | Premium Dermatology Clinic</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'metallic-silver': '#E5E4E2',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <span class="logo-text">SAURA<span>BH</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Doctor</a></li>
+                <li><a href="#treatments">Treatments</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn btn-primary">Book Appointment</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center bg-[#E5E4E2]">
+            <div class="container mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-0 min-h-screen items-center">
+                <!-- Left Content -->
+                <div class="flex flex-col justify-center py-20 md:py-0 pr-0 md:pr-12 space-y-8" data-aos="fade-right">
+                    <div class="space-y-4">
+                        <span class="inline-block text-gold font-semibold tracking-[4px] text-xs uppercase">Est. 2014</span>
+                        <h1 class="text-4xl md:text-6xl font-serif text-black leading-tight">
+                            Advanced Skin & <br class="hidden md:block"> Hair Care Clinic
+                        </h1>
+                        <p class="text-gray-600 text-lg md:text-xl max-w-lg font-light leading-relaxed">
+                            Experience professional dermatology treatments designed for healthy, radiant, and beautiful skin. Personalized care meets medical excellence.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-black text-white px-8 py-4 text-xs tracking-widest font-bold uppercase hover:bg-gold transition-colors duration-300 text-center">
+                            BOOK APPOINTMENT
+                        </a>
+                        <a href="#treatments" class="border border-black text-black px-8 py-4 text-xs tracking-widest font-bold uppercase hover:bg-black hover:text-white transition-all duration-300 text-center">
+                            VIEW TREATMENTS
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Image -->
+                <div class="relative h-[50vh] md:h-full w-full overflow-hidden" data-aos="fade-left">
+                    <img src="hero-model.png" alt="Beauty and Skincare Model" class="absolute inset-0 w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute inset-0 bg-black/5"></div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-4">
+                <span class="text-[10px] tracking-[4px] text-gray-400 uppercase">Discover More</span>
+                <div class="w-[1px] h-12 bg-gold/50 relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-full bg-gold animate-bounce"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctor Section -->
+        <section id="about" class="doctor-section">
+            <div class="container grid">
+                <div class="doctor-image" data-aos="fade-right">
+                    <img src="doctor.png" alt="Dr. Saurabh Jaiswal">
+                    <div class="experience-badge">
+                        <span class="number">10+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="doctor-info" data-aos="fade-up">
+                    <span class="subtitle">Meet Our Specialist</span>
+                    <h2>Dr. Saurabh Jaiswal</h2>
+                    <p class="specialty">MD - Dermatologist, Venereologist & Leprologist</p>
+                    <p class="description">
+                        Dr. Saurabh Jaiswal is a highly skilled dermatologist dedicated to providing premium skin and hair care solutions. With an average rating of 4.90 based on over 600 patient reviews, he is one of Nagpur's most trusted skin specialists.
+                    </p>
+                    <div class="trust-stats">
+                        <div class="stat">
+                            <span class="stat-value">4.9/5</span>
+                            <span class="stat-label">Google Rating</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">600+</span>
+                            <span class="stat-label">Happy Patients</span>
+                        </div>
+                    </div>
+                    <ul class="doctor-features">
+                        <li>Expert in Laser and Aesthetic Dermatology</li>
+                        <li>Advanced hair loss treatments (PRP, GFC)</li>
+                        <li>Results-driven clinical dermatology</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Book Appointment</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatments Section -->
+        <section id="treatments" class="treatments-section">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span class="subtitle">Our Services</span>
+                    <h2>Advanced Treatments</h2>
+                    <p>Tailored solutions for your unique skin and hair needs.</p>
+                </div>
+                <div class="treatments-grid">
+                    <!-- Treatment Card 1 -->
+                    <div class="treatment-card" data-aos="zoom-in">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+                        </div>
+                        <h3>Acne Treatment</h3>
+                        <p>Comprehensive care for persistent acne and scarring using advanced clinical protocols.</p>
+                    </div>
+                    <!-- Treatment Card 2 -->
+                    <div class="treatment-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z"/></svg>
+                        </div>
+                        <h3>Hair Loss Treatment</h3>
+                        <p>Restoring hair density with advanced PRP Therapy and medically-proven hair regrowth solutions.</p>
+                    </div>
+                    <!-- Treatment Card 3 -->
+                    <div class="treatment-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3>Skin Whitening</h3>
+                        <p>Safe and effective glutathione and peel-based treatments for a brighter, even-toned complexion.</p>
+                    </div>
+                    <!-- Treatment Card 4 -->
+                    <div class="treatment-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5"/><path d="M17 12h5"/><path d="M12 2v5"/><path d="M12 17v5"/><path d="m4.93 4.93 3.54 3.54"/><path d="m15.54 15.54 3.54 3.54"/><path d="m19.07 4.93-3.54 3.54"/><path d="m8.46 15.54-3.54 3.54"/></svg>
+                        </div>
+                        <h3>Laser Treatment</h3>
+                        <p>State-of-the-art laser technology for hair removal, pigment reduction, and skin resurfacing.</p>
+                    </div>
+                    <!-- Treatment Card 5 -->
+                    <div class="treatment-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v19"/><path d="M5 8h14"/><path d="M15 21a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6Z"/></svg>
+                        </div>
+                        <h3>Chemical Peel</h3>
+                        <p>Controlled exfoliation treatments to address fine lines, sun damage, and skin texture.</p>
+                    </div>
+                    <!-- Treatment Card 6 -->
+                    <div class="treatment-card" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4v8Z"/><path d="M15 13a3 3 0 1 0-6 0"/></svg>
+                        </div>
+                        <h3>HydraFacial</h3>
+                        <p>A multi-step treatment that cleanses, exfoliates, and hydrates for an instant glow.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <span class="subtitle">Testimonials</span>
+                    <h2>Patient Experiences</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card" data-aos="fade-up">
+                        <div class="stars">★★★★★</div>
+                        <p>"Dr. Saurabh is amazing. My acne cleared up in just three sessions. Highly recommend his clinic for anyone with skin issues."</p>
+                        <div class="patient-name">- Priya Sharma</div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stars">★★★★★</div>
+                        <p>"Best hair loss treatment in Nagpur. After PRP therapy, I can see a significant difference in my hair density."</p>
+                        <div class="patient-name">- Rahul Verma</div>
+                    </div>
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stars">★★★★★</div>
+                        <p>"Very professional staff and the clinic is so luxurious. The HydraFacial results were instant and fantastic."</p>
+                        <div class="patient-name">- Anjali Goel</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="subtitle">Contact Us</span>
+                    <h2>Get in Touch</h2>
+                    <div class="info-item">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 82757 57171</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Opposite Centre Point Hotel, First floor, Central Bazar Road, Ramdaspeth, Nagpur</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@drjaiswalclinic.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Mon - Sat: 11:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-box" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Select Treatment</option>
+                                <option>Acne Treatment</option>
+                                <option>Hair Loss Treatment</option>
+                                <option>Skin Whitening</option>
+                                <option>Laser Treatment</option>
+                                <option>HydraFacial</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Book Appointment Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo">
+                    <span class="logo-text">SAURA<span>BH</span></span>
+                </div>
+                <p>Establishing the gold standard in aesthetic and clinical dermatology. We combine advanced technology with personalized care to enhance your natural beauty.</p>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-map">
+                <h3>Our Location</h3>
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=Dr.%20Saurabh%20Jaiswal%20Skin%20%26%20Hair%20Clinic%20Nagpur&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container split">
+                <p>&copy; 2024 Dr. Saurabh Jaiswal Skin & Hair Clinic. All rights reserved.</p>
+                <p>Designed for Luxury Performance</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-social">
+        <a href="https://wa.me/918275757171" class="whatsapp" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-11.7 8.5 8.5 0 0 1 7.6 11.7l1.4 1.4L21 11.5Z"/></svg>
+        </a>
+        <a href="#" class="instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
